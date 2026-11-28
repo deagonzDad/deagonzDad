@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="452" viewBox="0 0 800 452">
+<rect width="800" height="452" fill="#121310"/>
+<text x="32" y="36" fill="#ffaa8b" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="3">03. TOOLBOX</text><path d="M171.4 31h48" stroke="#55564e"/>
+<rect x="32" y="60" width="736" height="368" fill="#242521" opacity="0.35"/>
+<text x="52" y="100" fill="#ffaa8b" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600">Backend</text>
+<text x="256" y="100" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >Python (Django/FastAPI), Node.js (NestJS/Express), C#</text>
+<text x="256" y="128" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >(ASP.NET/Core), TypeScript, Hexagonal Architecture</text>
+<path d="M32 152.5h736" stroke="#242521"/>
+<text x="52" y="192" fill="#ffaa8b" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600">Frontend and mobile</text>
+<text x="256" y="192" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >React / React Native, Astro, Angular, HTML5 / CSS3,</text>
+<text x="256" y="220" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >Tailwind CSS, JavaScript (ES6+)</text>
+<path d="M32 244.5h736" stroke="#242521"/>
+<text x="52" y="284" fill="#ffaa8b" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600">Data</text>
+<text x="256" y="284" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >PostgreSQL, Prisma, Sequelize, Entity Framework,</text>
+<text x="256" y="312" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >SQLite, MongoDB</text>
+<path d="M32 336.5h736" stroke="#242521"/>
+<text x="52" y="376" fill="#ffaa8b" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600">Delivery</text>
+<text x="256" y="376" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >Docker / Docker Compose, AWS (S3/Lambda/Dynamo), CI/CD</text>
+<text x="256" y="404" fill="#f5f2eb" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >(GitHub Actions), RESTful APIs, Git</text>
+<path d="M32 428.5h736" stroke="#242521"/>
+</svg>

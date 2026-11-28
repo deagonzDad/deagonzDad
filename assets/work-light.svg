@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="702" viewBox="0 0 800 702">
+<rect width="800" height="702" fill="#fdfcf4"/>
+<text x="32" y="36" fill="#661f00" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="3">02. SELECTED WORK</text><path d="M239.8 31h48" stroke="#757685"/>
+<rect x="32.5" y="60.5" width="735" height="186" fill="none" stroke="#e6e0c0"/>
+<text x="56" y="94" fill="#661f00" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1">Retail · Django REST</text>
+<text x="56" y="132" fill="#000000" font-family="'EB Garamond', Garamond, 'Palatino Linotype', Georgia, serif" font-size="30" font-weight="600">Full-Scale POS System</text>
+<text x="56" y="168" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >A comprehensive Point of Sale system built with Django and PostgreSQL,</text>
+<text x="56" y="196" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >featuring AWS S3 integration and mobile app endpoints.</text>
+<text x="56" y="224" fill="#2242b5" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" xml:space="preserve">Django   PostgreSQL   AWS   Python</text>
+<rect x="32.5" y="262.5" width="735" height="186" fill="none" stroke="#e6e0c0"/>
+<text x="56" y="296" fill="#661f00" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1">Hospitality · .NET Core</text>
+<text x="56" y="334" fill="#000000" font-family="'EB Garamond', Garamond, 'Palatino Linotype', Georgia, serif" font-size="30" font-weight="600">Hotel Management API</text>
+<text x="56" y="370" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >A robust RESTful API for hotel operations, developed with C#.NET Core and</text>
+<text x="56" y="398" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >SQLite, featuring secure authentication and role management.</text>
+<text x="56" y="426" fill="#2242b5" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" xml:space="preserve">C#   .NET Core   SQLite   REST</text>
+<rect x="32.5" y="464.5" width="735" height="214" fill="none" stroke="#e6e0c0"/>
+<text x="56" y="498" fill="#661f00" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1">Mobile · React Native</text>
+<text x="56" y="536" fill="#000000" font-family="'EB Garamond', Garamond, 'Palatino Linotype', Georgia, serif" font-size="30" font-weight="600">Offline-First Ticket System</text>
+<text x="56" y="572" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >A React Native application designed for synchronization between offline</text>
+<text x="56" y="600" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >and online states, ensuring zero data loss during connectivity</text>
+<text x="56" y="628" fill="#000000" font-family="'Libre Caslon Text', 'Book Antiqua', Georgia, serif" font-size="17" >transitions.</text>
+<text x="56" y="656" fill="#2242b5" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" xml:space="preserve">React Native   SQLite   Mobile</text>
+</svg>

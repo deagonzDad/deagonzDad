@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+<rect width="800" height="200" fill="#fdfcf4"/>
+<text x="32" y="52" fill="#661f00" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="3">DENIS DZIB</text><path d="M160 47h48" stroke="#757685"/>
+<text x="30" y="112" fill="#000000" font-family="'EB Garamond', Garamond, 'Palatino Linotype', Georgia, serif" font-size="48" font-weight="600">Full Stack Developer,</text>
+<text x="30" y="166" fill="#2242b5" font-family="'EB Garamond', Garamond, 'Palatino Linotype', Georgia, serif" font-size="48" font-weight="600" font-style="italic">NestJS &amp; Django</text>
+</svg>
