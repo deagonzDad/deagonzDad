@@ -19,7 +19,7 @@ I studied mechatronic engineering, I'm currently learning Astro, and I like meet
 <!-- profile:work:end -->
 
 <!-- profile:toolbox:start -->
-<a href="https://carael.dev/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" width="100%" alt="Toolbox. Backend: Python (Django/FastAPI), Node.js (NestJS/Express), C# (ASP.NET/Core), TypeScript, Hexagonal Architecture. Frontend and mobile: React / React Native, Astro, Angular, HTML5 / CSS3, Tailwind CSS, JavaScript (ES6+). Data: PostgreSQL, Prisma, Sequelize, Entity Framework, SQLite, MongoDB. Delivery: Docker / Docker Compose, AWS (S3/Lambda/Dynamo), CI/CD (GitHub Actions), RESTful APIs, Git."></picture></a>
+<a href="https://carael.dev/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" width="100%" alt="Toolbox. Backend: Python (Django/FastAPI), Node.js (NestJS/Express), C# (ASP.NET/Core), TypeScript, Hexagonal Architecture. Frontend: React / React Native, Astro, Angular, HTML5 / CSS3, Tailwind CSS, JavaScript (ES6+). Databases &amp; ORM: PostgreSQL, Prisma, Sequelize, Entity Framework, SQLite, MongoDB. Cloud &amp; DevOps: Docker / Docker Compose, AWS (S3/Lambda/Dynamo), CI/CD (GitHub Actions), RESTful APIs, Git."></picture></a>
 <!-- profile:toolbox:end -->
 
 <p>
