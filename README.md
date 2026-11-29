@@ -15,7 +15,7 @@ I studied mechatronic engineering, I'm currently learning Astro, and I like meet
 <!-- profile:now:end -->
 
 <!-- profile:work:start -->
-<a href="https://carael.dev/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" width="100%" alt="Selected work. Full-Scale POS System: A comprehensive Point of Sale system built with Django and PostgreSQL, featuring AWS S3 integration and mobile app endpoints. Hotel Management API: A robust RESTful API for hotel operations, developed with C#.NET Core and SQLite, featuring secure authentication and role management. Offline-First Ticket System: A React Native application designed for synchronization between offline and online states, ensuring zero data loss during connectivity transitions."></picture></a>
+<a href="https://carael.dev/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" width="100%" alt="Selected work. Full-Scale POS System: A comprehensive Point of Sale system built with Django and PostgreSQL, featuring AWS S3 integration and mobile app endpoints. Hotel Management API: A robust RESTful API for hotel operations, developed with C#.NET Core and SQLite, featuring secure authentication and role management. Offline-First Ticket System: A React Native application designed for synchronization between offline and online states, ensuring zero data loss during connectivity transitions. 100 Dream Destinations: A static Astro site for exploring 100 travel destinations through interactive maps, built from Anell Velazquez's design."></picture></a>
 <!-- profile:work:end -->
 
 <!-- profile:toolbox:start -->
